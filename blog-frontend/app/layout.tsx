@@ -5,6 +5,7 @@ import AuthProvider from './providers/SessionProvider';
 import LayoutClientWrapper from './components/LayoutClientWrapper';
 import ThemeWrapper from './components/ThemeProvider';
 import 'leaflet/dist/leaflet.css';
+import { Analytics } from '@vercel/analytics/next';
 
 
 
@@ -47,7 +48,7 @@ export default function RootLayout({
             <LayoutClientWrapper>{children}</LayoutClientWrapper>
           </ThemeWrapper>
         </AuthProvider>
-
+        <Analytics />
       </body>
     </html>
   );
