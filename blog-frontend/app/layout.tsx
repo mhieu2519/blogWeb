@@ -6,7 +6,7 @@ import LayoutClientWrapper from './components/LayoutClientWrapper';
 import ThemeWrapper from './components/ThemeProvider';
 import 'leaflet/dist/leaflet.css';
 
-
+import { Analytics } from "@vercel/analytics/react" // Hoặc /next tùy phiên bản
 
 
 const geistSans = Geist({
@@ -47,7 +47,8 @@ export default function RootLayout({
             <LayoutClientWrapper>{children}</LayoutClientWrapper>
           </ThemeWrapper>
         </AuthProvider>
-
+        {/* 2. THÊM THẺ ANALYTICS*/}
+        <Analytics />
       </body>
     </html>
   );
