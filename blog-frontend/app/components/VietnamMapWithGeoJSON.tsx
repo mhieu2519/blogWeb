@@ -55,8 +55,8 @@ export default function VietnamMapWithGeoJSON() {
                 scrollWheelZoom={false}
             >
                 <TileLayer
-                    url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-                    attribution='© OpenStreetMap'
+                    url="https://mt1.google.com/vt/lyrs=m&x={x}&y={y}&z={z}"
+                    attribution='&copy; Google Maps'
                 />
                 {geoData && <GeoJSON data={geoData} onEachFeature={onEachFeature} />}
             </MapContainer>
